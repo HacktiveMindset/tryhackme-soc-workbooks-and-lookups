@@ -628,25 +628,6 @@ Knowing the device alone is not enough. Analysts also need to understand who own
 
 ---
 
-## 12. Next Lesson: Network Diagrams
-
-The next lesson will focus on understanding corporate network infrastructure and how SOC analysts use network diagrams during security investigations.
-
-### Upcoming Topics
-
-- Introduction to network diagrams.
-- Internal and external networks.
-- IP addresses and subnets.
-- Firewalls and routers.
-- Network segmentation.
-- Identifying suspicious source and destination IP addresses.
-- Understanding network communication during SOC investigations.
-
-**Learning Path:**
-
-SOC Fundamentals → Workbooks and Lookups → Assets and Identities → Network Diagrams → Practical SOC Investigation.
-
----
 
 ## 13. References
 
